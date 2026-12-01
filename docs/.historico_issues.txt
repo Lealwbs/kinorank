@@ -1,0 +1,389 @@
+================================================================================
+HISTORICO DE ISSUES - Lealwbs/kinorank
+================================================================================
+Repositorio: https://github.com/Lealwbs/kinorank
+Total de issues registradas: 19 (17 selecionadas no lote final + #3 e #13 encerradas antes)
+Exportado em: 2026-12-01
+
+--------------------------------------------------------------------------------
+Issue #19: Revisão Cruzada dos Contratos
+URL: https://github.com/Lealwbs/kinorank/issues/19
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Nenhuma
+Criada em: 2026-01-13T00:22:39Z
+Fechada em: 2026-11-30T01:18:31Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:**
+Garantir que os contratos fazem sentido para quem vai implementar.
+
+Escopo:
+
+* Desenvolvedor Python revisa contratos da API Java
+* Desenvolvedor Java revisa contratos do serviço Python
+* Ajustes finais no `api-spec.md`
+
+Entrega:
+
+* Documento validado pelos dois lados.
+
+--------------------------------------------------------------------------------
+Issue #18: Padronizar Modelos de Dados e Erros
+URL: https://github.com/Lealwbs/kinorank/issues/18
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Nenhuma
+Criada em: 2026-01-13T00:22:26Z
+Fechada em: 2026-11-30T01:18:29Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:**
+Definir padrões comuns entre os serviços.
+
+Escopo:
+
+* Estrutura padrão de resposta (sucesso/erro)
+* Códigos de erro
+* Campos obrigatórios/opcionais
+* Padrão de mensagens
+
+Entrega:
+
+* Padrões documentados no `api-spec.md`.
+
+--------------------------------------------------------------------------------
+Issue #17: Definir Contrato da API Java
+URL: https://github.com/Lealwbs/kinorank/issues/17
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Nenhuma
+Criada em: 2026-01-13T00:22:13Z
+Fechada em: 2026-11-30T01:18:27Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:**
+Definir como a API principal expõe os endpoints para clientes externos.
+
+Escopo:
+
+* Definir endpoints públicos da API
+* Mapear como a API chama o serviço de ML
+* Definir formatos de request/response
+* Documentar no `api-spec.md`
+
+Entrega:
+
+* Contrato da API Java documentado.
+
+--------------------------------------------------------------------------------
+Issue #16: Definir Contrato do Serviço de ML
+URL: https://github.com/Lealwbs/kinorank/issues/16
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Nenhuma
+Criada em: 2026-01-13T00:22:00Z
+Fechada em: 2026-11-30T01:18:26Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:**
+Definir os endpoints e formatos do microsserviço em Python.
+
+Escopo:
+
+* Definir `/index` (POST)
+
+  * Entrada: `{ "id": int, "text": "string" }`
+  * Resposta esperada
+* Definir `/recommend` (GET)
+
+  * Query params: `text`, `top_k`
+  * Formato de retorno
+* Definir `/health`
+* Documentar tudo no `api-spec.md`
+
+Entrega:
+
+* Contrato do serviço de ML documentado.
+
+--------------------------------------------------------------------------------
+Issue #15: Estrutura Inicial da API
+URL: https://github.com/Lealwbs/kinorank/issues/15
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Nenhuma
+Criada em: 2026-01-13T00:20:41Z
+Fechada em: 2026-11-30T01:18:24Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:**
+Criar a estrutura básica da API Java.
+
+Escopo:
+
+* Criar projeto base (Spring Boot ou Quarkus)
+* Estrutura de pacotes e arquivos iniciais
+* Sem regras de negócio ou integrações
+
+Entrega:
+
+* API criada apenas com estrutura inicial.
+
+--------------------------------------------------------------------------------
+Issue #14: Estrutura Inicial do Serviço de ML
+URL: https://github.com/Lealwbs/kinorank/issues/14
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Nenhuma
+Criada em: 2026-01-13T00:20:28Z
+Fechada em: 2026-11-30T01:18:22Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:**
+Criar a estrutura básica do microsserviço de Machine Learning.
+
+Escopo:
+
+* Criar pasta `ml-service`
+* Arquivos base (`app.py`, `requirements.txt`)
+* Organização inicial de pastas internas
+
+Entrega:
+
+* Serviço de ML com estrutura criada, sem foco em funcionalidade.
+
+--------------------------------------------------------------------------------
+Issue #13: Base de Containers do Projeto
+URL: https://github.com/Lealwbs/kinorank/issues/13
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Nenhuma
+Criada em: 2026-01-13T00:20:03Z
+Fechada em: 2026-02-11T14:03:58Z
+Na selecao de 17 issues: Nao (encerrada anteriormente)
+
+Descricao:
+**Descrição:**
+Criar a estrutura mínima relacionada a Docker para o projeto.
+
+Escopo:
+
+* Criar pastas de infraestrutura
+* Adicionar arquivos base de Docker (`Dockerfile` e `docker-compose.yml`)
+* Estrutura pensada só para organização, não para rodar tudo ainda
+
+Entrega:
+
+* Estrutura de Docker criada no repositório.
+
+--------------------------------------------------------------------------------
+Issue #12: Documentação
+URL: https://github.com/Lealwbs/kinorank/issues/12
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Documentation
+Criada em: 2026-01-09T20:39:30Z
+Fechada em: 2026-11-30T01:18:20Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Criar script de carga inicial (50+ itens) para demonstrar a recomendação. Finalizar o README.md com diagrama de arquitetura, instruções de execução e exemplos de chamadas via CURL.
+
+**Entrega:** Repositório pronto para apresentação e exibição em portfólio.
+
+--------------------------------------------------------------------------------
+Issue #11: Dockerização Multistage
+URL: https://github.com/Lealwbs/kinorank/issues/11
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Infrastructure
+Criada em: 2026-01-09T20:39:15Z
+Fechada em: 2026-11-30T01:18:19Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Criar Dockerfile otimizado para Java (JRE slim) e Python (dependências de ML). Atualizar o docker-compose.yml para subir os três containers comunicando-se via rede interna do Docker.
+
+**Entrega:** Sistema completo subindo com um único comando docker-compose up.
+
+--------------------------------------------------------------------------------
+Issue #10: Integração com FAISS
+URL: https://github.com/Lealwbs/kinorank/issues/10
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Python
+Criada em: 2026-01-09T20:37:06Z
+Fechada em: 2026-11-30T01:18:17Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Implementar o índice FAISS para armazenamento e busca vetorial.
+- No /index: Adicionar o vetor ao índice atrelado ao ID.
+- No /recommend: Transformar a query em vetor e buscar os top_k IDs mais próximos.
+
+**Entrega:** Motor de busca vetorial funcional em memória.
+
+--------------------------------------------------------------------------------
+Issue #9: Implementação do Embedder (IA)
+URL: https://github.com/Lealwbs/kinorank/issues/9
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Python
+Criada em: 2026-01-09T20:36:47Z
+Fechada em: 2026-11-30T01:18:15Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Integrar a biblioteca sentence-transformers. Configurar o modelo all-MiniLM-L6-v2. Criar função que transforma string em vetor de 384 dimensões.
+
+**Entrega:** Log no console exibindo o vetor gerado a partir de um texto de entrada.
+
+--------------------------------------------------------------------------------
+Issue #8: Setup FastAPI
+URL: https://github.com/Lealwbs/kinorank/issues/8
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Python
+Criada em: 2026-01-09T20:36:28Z
+Fechada em: 2026-11-30T01:18:14Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Inicializar projeto FastAPI. Criar as rotas /health, /index e /recommend com retornos fixos (Mocks).
+
+**Entrega:** Servidor Python rodando e respondendo JSON estático.
+
+--------------------------------------------------------------------------------
+Issue #7: Recommender Client e Fallback
+URL: https://github.com/Lealwbs/kinorank/issues/7
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Java
+Criada em: 2026-01-09T20:36:08Z
+Fechada em: 2026-11-30T01:18:12Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Implementar WebClient para chamar o Python /recommend. Implementar lógica de fallback: se o Python estiver offline, retornar uma lista vazia ou erro amigável ao usuário.
+
+**Entrega:** Integração de consumo de API concluída.
+
+--------------------------------------------------------------------------------
+Issue #6: Implementação do CRUD
+URL: https://github.com/Lealwbs/kinorank/issues/6
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Java
+Criada em: 2026-01-09T20:35:46Z
+Fechada em: 2026-11-30T01:18:10Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Criar endpoints de CRUD. No método de criação (POST), garantir que, após salvar no banco, o Java envie o ID e o Texto para o endpoint /index do Python. Fluxo de Indexação.
+
+**Entrega:** Item persistido no banco e enviado (via log ou HTTP) para o serviço secundário.
+
+--------------------------------------------------------------------------------
+Issue #5: Modelagem de Dados
+URL: https://github.com/Lealwbs/kinorank/issues/5
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Java
+Criada em: 2026-01-09T20:35:14Z
+Fechada em: 2026-11-30T01:18:08Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Criar entidade Item (id, name, description, category). Configurar o ItemRepository para persistência no PostgreSQL.
+
+**Entrega:** Tabelas criadas automaticamente no banco via Hibernate.
+
+--------------------------------------------------------------------------------
+Issue #4: Setup Spring Boot
+URL: https://github.com/Lealwbs/kinorank/issues/4
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Nenhum
+Labels: Java
+Criada em: 2026-01-09T20:34:48Z
+Fechada em: 2026-11-30T01:18:07Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Inicializar projeto Spring Boot (Web, JPA, Postgres Driver). Health Check: Implementar endpoint GET /health retornando status 200.
+**Entrega:** Aplicação Java rodando e respondendo ao primeiro endpoint.
+
+Comentarios (1):
+  - [2026-01-17T14:33:05Z] @RecursiveMind21:
+    [intitalproject.zip](https://github.com/user-attachments/files/24689700/intitalproject.zip) i have attached the project zip just unzip and the requires is done.
+
+--------------------------------------------------------------------------------
+Issue #3: Docker Compose Inicial
+URL: https://github.com/Lealwbs/kinorank/issues/3
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: PureVice
+Labels: Infrastructure
+Criada em: 2026-01-09T20:34:19Z
+Fechada em: 2026-02-11T14:02:12Z
+Na selecao de 17 issues: Nao (encerrada anteriormente)
+
+Descricao:
+**Descrição:** Configurar docker-compose.yml apenas com o serviço PostgreSQL. Banco de Dados, definir credenciais, nome do banco (recommendation_db) e porta (5432).
+**Entrega:** Banco de dados rodando via Docker e acessível localmente.
+
+--------------------------------------------------------------------------------
+Issue #2: Definição de Contratos e Arquitetura
+URL: https://github.com/Lealwbs/kinorank/issues/2
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Lealwbs
+Labels: Documentation
+Criada em: 2026-01-09T20:33:57Z
+Fechada em: 2026-11-30T01:18:05Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Criação do arquivo api-spec.md definindo os endpoints:
+- Python /index (POST): Recebe {"id": int, "text": "string"}.
+- Python /recommend (GET): Recebe ?text=string&top_k=int.
+- Endpoints de Health: /health em ambos os serviços.
+
+**Entrega:** Documentação de contrato aceita por ambos os desenvolvedores.
+
+--------------------------------------------------------------------------------
+Issue #1: Setup de Ambiente e Repositórios
+URL: https://github.com/Lealwbs/kinorank/issues/1
+Estado: CLOSED
+Autor: Lealwbs (Italo Leal)
+Assignees: Lealwbs, PureVice
+Labels: Infrastructure
+Criada em: 2026-01-09T20:33:11Z
+Fechada em: 2026-11-30T01:18:03Z
+Na selecao de 17 issues: Sim (lote 17/17)
+
+Descricao:
+**Descrição:** Instalação das dependências locais (Java 17+, Python 3.10+, Docker). Criação da organização no GitHub e do repositório: ai-recommendation-system;
+
+**Entrega:** Estrutura de pastas e repositórios pronta para receber código.
